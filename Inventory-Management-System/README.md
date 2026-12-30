@@ -14,7 +14,7 @@ An Excel workbook that tracks stock for a small office supplies shop. It shows w
 | Products | Product list with unit cost, opening stock and reorder level (inputs) |
 | Transactions | Every delivery ("In") and sale ("Out"). New rows can be added at the bottom. |
 
-![Dashboard](images/inventory_dashboard.png)
+![Dashboard](Images/inventory_dashboard.png)
 
 ## How the formulas work
 
