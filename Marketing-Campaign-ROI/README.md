@@ -15,7 +15,7 @@ An Excel dashboard that compares Facebook ad campaigns by click rate, cost and r
 
 Every number on the Dashboard is a formula. The data has no sales values, so the workbook uses an **assumption**: each approved conversion (a customer who bought) is worth **$100**. You can change this in the yellow cell, and every ROI updates.
 
-![Dashboard](images/dashboard.png)
+![Dashboard](Images/marketing_dashboard.png)
 
 ## Key findings
 
